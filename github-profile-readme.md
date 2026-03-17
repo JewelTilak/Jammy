@@ -1,17 +1,17 @@
-# Hey there! 👋 I'm [Your Name]
+# Hey there! 👋 I'm Jewel
 
 <div align="center">
   <p>
     <strong>Full Stack Developer</strong> • <strong>Open Source Enthusiast</strong> • <strong>Problem Solver</strong>
   </p>
   <p>
-    <a href="https://linkedin.com/in/yourprofile">
+    <a href="https://linkedin.com/in/JewelTilak">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
-    <a href="https://twitter.com/yourhandle">
+    <a href="https://twitter.com/jeweltilak">
       <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
     </a>
-    <a href="mailto:your@email.com">
+    <a href="mailto:jeweltilak@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
     </a>
   </p>
@@ -23,11 +23,11 @@
 
 I'm a passionate developer who loves building elegant solutions to complex problems. With experience in **full-stack development**, I focus on creating performant, user-friendly applications that make a real impact.
 
-- 🔭 Currently working on **[Your Current Project]**
-- 🌱 Learning **[What you're learning]**
-- 💡 Interested in **Web Development**, **Open Source**, **DevOps**
-- 💬 Ask me about **React**, **Node.js**, **Python**, **System Design**
-- 📧 Reach me at: **your.email@example.com**
+- 🔭 Currently working on **[HUMANOID]**
+- 🌱 Learning **[CAD]**
+- 💡 Interested in **Machine Learning**, **Open Source**, **Robotics**
+- 💬 Ask me about **Python**, **Node.js**, **React**, **Git**
+- 📧 Reach me at: **jeweltilak676@gmail.com**
 
 ---
 
